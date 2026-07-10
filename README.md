@@ -53,8 +53,8 @@ FastAPI microservice monitoring live stock prices with configurable threshold-ba
 
 Analyzed 20,000+ customer sessions across a 4-stage conversion funnel, identifying a **59.62% checkout abandonment rate** driving the largest revenue leakage. Processed $1.17M+ in transaction data and built an interactive Power BI dashboard tracking 7+ KPIs (revenue, conversion rate, channel, device, region, category). Recommended checkout optimizations and targeted campaigns projected to recover 10%+ lost conversions per cycle.
 
-**[Customer Shopping Behavior Analysis](https://github.com/sriharshitha37/Customer_Shopping_Behavior)**
-`Python` `Pandas` `PostgreSQL` `Power BI`   .[Github](https://github.com/sriharshitha37/Customer_Shopping_Behavior)
+**[Customer Shopping Behavior Analysis](https://github.com/sriharshitha37/customer_shopping_behavior_analysis)**
+`Python` `Pandas` `PostgreSQL` `Power BI`   .[Github](https://github.com/sriharshitha37/customer_shopping_behavior_analysis)
 
 Analyzed retail customer data to uncover drivers of repeat purchases, including discounts, seasonality, and shipping type. Cleaned and engineered features (age groups, purchase frequency conversion) in Pandas, then loaded data into PostgreSQL via SQLAlchemy for analysis using subqueries and window functions segmenting customers into New, Returning, and Loyal tiers and ranking top-selling products per category. Built an interactive Power BI dashboard with slicers for subscription status, gender, and category, surfacing KPIs like average spend and review ratings across demographics.
 
