@@ -1,27 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420">
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="720" viewBox="0 0 2048 720">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080b16"/><stop offset=".55" stop-color="#101127"/><stop offset="1" stop-color="#101b2a"/></linearGradient>
- <radialGradient id="glow"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".35"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
- <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03040f"/><stop offset=".65" stop-color="#03051b"/><stop offset="1" stop-color="#080a20"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4621ff"/><stop offset=".55" stop-color="#9a44ff"/><stop offset="1" stop-color="#391aff"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#438cff"/><stop offset="1" stop-color="#32e6ff"/></linearGradient>
+ <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="24"/></filter>
 </defs>
-<rect width="1400" height="420" rx="28" fill="url(#bg)"/>
-<circle cx="1130" cy="125" r="390" fill="url(#glow)"/>
-<g opacity=".12" stroke="#7e8aa8" stroke-width="1"><path d="M0 70H1400M0 140H1400M0 210H1400M0 280H1400M0 350H1400"/><path d="M70 0V420M140 0V420M210 0V420M280 0V420M350 0V420M420 0V420M490 0V420M560 0V420M630 0V420M700 0V420M770 0V420M840 0V420M910 0V420M980 0V420M1050 0V420M1120 0V420M1190 0V420M1260 0V420M1330 0V420"/></g>
-<rect x="70" y="66" width="6" height="288" rx="3" fill="url(#accent)"/>
-<text x="110" y="130" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="7" fill="#b9c5dc">PORTFOLIO / 2026</text>
-<text x="105" y="214" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" fill="#f4f6ff">SRI HARSHITHA</text>
-<text x="110" y="266" font-family="Arial, Helvetica, sans-serif" font-size="27" letter-spacing="4" fill="url(#accent)">DATA  ·  ENGINEERING  ·  AI</text>
-<text x="110" y="325" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#a9b4cb">Building pipelines. Analyzing problems. Turning ideas into systems.</text>
-<g transform="translate(940 90)" fill="none" stroke="url(#accent)" stroke-width="2.5" opacity=".9">
-<rect x="0" y="0" width="310" height="230" rx="18" stroke="#7b82ac" opacity=".55"/>
-<path d="M0 45H310" stroke="#7b82ac" opacity=".5"/>
-<circle cx="22" cy="23" r="5" fill="#a78bfa" stroke="none"/><circle cx="40" cy="23" r="5" fill="#67e8f9" stroke="none"/><circle cx="58" cy="23" r="5" fill="#8d99b8" stroke="none"/>
-<text x="28" y="92" font-family="monospace" font-size="18" fill="#a78bfa" stroke="none">01</text>
-<text x="70" y="92" font-family="monospace" font-size="18" fill="#d5def4" stroke="none">raw_data  →  transform()</text>
-<text x="28" y="132" font-family="monospace" font-size="18" fill="#a78bfa" stroke="none">02</text>
-<text x="70" y="132" font-family="monospace" font-size="18" fill="#d5def4" stroke="none">warehouse  →  insight</text>
-<text x="28" y="172" font-family="monospace" font-size="18" fill="#a78bfa" stroke="none">03</text>
-<text x="70" y="172" font-family="monospace" font-size="18" fill="#d5def4" stroke="none">systems  →  scale</text>
-<path d="M30 195H278" stroke="#67e8f9" opacity=".55"/>
+<rect width="2048" height="720" fill="url(#bg)"/>
+<ellipse cx="1660" cy="520" rx="550" ry="230" fill="#182cbb" opacity=".25" filter="url(#soft)"/>
+<!-- wave ribbons top left -->
+<g fill="none" stroke="url(#violet)" opacity=".7">
+<path stroke-width="2" d="M-60 -40 C120 10 155 60 265 30 S390 -35 530 -50"/>
+<path stroke-width="2" d="M-60 -20 C120 30 160 90 275 50 S395 -20 535 -35"/>
+<path stroke-width="2" d="M-60 0 C125 45 175 120 285 75 S405 0 545 -20"/>
+<path stroke-width="2" d="M-60 20 C135 65 185 150 295 100 S420 20 555 0"/>
+<path stroke-width="2" d="M-60 40 C140 85 190 175 305 125 S430 40 565 20"/>
+<path stroke-width="2" d="M-60 60 C150 105 200 200 315 150 S440 60 575 40"/>
 </g>
+<!-- left lower wave -->
+<g fill="none" stroke="#853dff" opacity=".8">
+<path stroke-width="2" d="M-70 530 C180 680 300 550 450 605 S680 735 880 635 S1160 585 1360 700"/>
+<path stroke-width="2" d="M-70 550 C180 700 300 570 450 625 S680 755 880 655 S1160 605 1360 720"/>
+<path stroke-width="2" d="M-70 570 C180 720 300 590 450 645 S680 775 880 675 S1160 625 1360 740"/>
+<path stroke-width="2" d="M-70 590 C180 740 300 610 450 665 S680 795 880 695 S1160 645 1360 760"/>
+<path stroke-width="2" d="M-70 610 C180 760 300 630 450 685 S680 815 880 715 S1160 665 1360 780"/>
+</g>
+<!-- name -->
+<text x="150" y="295" font-family="Georgia, 'Times New Roman', serif" font-size="110" letter-spacing="9" fill="#f7f5ff">SRI HARSHITHA</text>
+<text x="155" y="365" font-family="Arial, Helvetica, sans-serif" font-size="38" letter-spacing="14" fill="#f3f3ff">DATA  •  ENGINEERING  •  AI  •  SOFTWARE</text>
+<path d="M285 448 H415 M1090 448 H1220" stroke="#bb76ff" stroke-width="2" opacity=".8"/>
+<text x="455" y="462" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="8" fill="#ba80ff">BUILD / ANALYZE / INNOVATE</text>
+<!-- cloud icon -->
+<g transform="translate(1280 90)" fill="none" stroke="url(#blue)" stroke-width="6" filter="url(#glow)">
+<path d="M45 95 C-15 95 -10 45 25 30 C40 -20 105 -15 130 28 C165 5 210 25 210 60 C250 80 225 130 180 130 H65 C40 130 20 115 45 95Z"/>
+<path d="M112 85 V150 M88 122 L112 98 L136 122 M158 85 V150 M134 122 L158 98 L182 122"/>
+</g>
+<!-- database icon -->
+<g transform="translate(1558 210)" filter="url(#glow)">
+<ellipse cx="85" cy="0" rx="85" ry="25" fill="#070c25" stroke="#50baff" stroke-width="5"/>
+<path d="M0 0 V130 C0 145 38 155 85 155 S170 145 170 130 V0" fill="#11104a" stroke="#62c9ff" stroke-width="5"/>
+<path d="M0 45 C0 60 38 70 85 70 S170 60 170 45 M0 92 C0 108 38 118 85 118 S170 108 170 92" fill="none" stroke="#9c71ff" stroke-width="5"/>
+<ellipse cx="85" cy="0" rx="85" ry="25" fill="none" stroke="#8e83ff" stroke-width="4"/>
+</g>
+<!-- code icon -->
+<g transform="translate(1715 58)" stroke="#9b69ff" stroke-width="5" fill="none" filter="url(#glow)">
+<rect x="0" y="0" width="138" height="100" rx="20"/>
+<path d="M58 28 L35 50 L58 72 M80 28 L103 50 L80 72 M74 22 L64 78"/>
+</g>
+<!-- brain/network motif -->
+<g transform="translate(1815 170)" stroke="#6b54ff" fill="none" stroke-width="2.5" filter="url(#glow)">
+<path d="M60 15 C35 -5 0 25 15 50 C-5 75 18 105 45 105 C60 130 95 120 105 98 C135 95 150 65 130 45 C135 15 95 0 60 15Z"/>
+<path d="M60 15 L70 48 L45 65 L65 90 L105 98 L90 45 L130 45 M15 50 L45 65 L20 85 L65 90 L95 120 M70 48 L105 25 L130 45 L105 98 L130 65"/>
+<g fill="#9e8cff"><circle cx="60" cy="15" r="5"/><circle cx="15" cy="50" r="5"/><circle cx="45" cy="65" r="5"/><circle cx="70" cy="48" r="5"/><circle cx="105" cy="25" r="5"/><circle cx="130" cy="45" r="5"/><circle cx="65" cy="90" r="5"/><circle cx="105" cy="98" r="5"/><circle cx="130" cy="65" r="5"/></g>
+</g>
+<!-- analytics chart card -->
+<g transform="translate(1330 360)" fill="#090c2b" stroke="#6541d8" stroke-width="3" filter="url(#glow)">
+<rect width="182" height="142" rx="16"/>
+<path d="M28 115 H150 M30 110 V78 H48 V96 H67 V57 H87 V85 H106 V40 H128 V110" stroke="#6c53ff" fill="none" stroke-width="6"/>
+<path d="M28 100 L50 80 L70 85 L93 54 L112 62 L145 26" fill="none" stroke="#a16aff" stroke-width="3"/>
+</g>
+<!-- laptop -->
+<g transform="translate(1580 380)" filter="url(#glow)">
+<path d="M45 0 H305 L265 170 H10 Z" fill="#050916" stroke="#7261ff" stroke-width="5"/>
+<g stroke="#7655ff" stroke-width="3" opacity=".75"><path d="M70 35 H210 M70 55 H245 M70 75 H170 M70 95 H230 M70 115 H145"/></g>
+<path d="M10 170 H265 L325 192 Q318 205 285 205 H-5 Q-25 202 10 170Z" fill="#141a43" stroke="#5a83ff" stroke-width="5"/>
+</g>
+<!-- small sparkles -->
+<g fill="#c79aff" filter="url(#glow)"><path d="M1168 100 L1178 135 L1212 145 L1178 155 L1168 190 L1158 155 L1124 145 L1158 135Z"/><circle cx="1250" cy="185" r="5"/><circle cx="1950" cy="80" r="7"/><circle cx="1800" cy="120" r="5"/><circle cx="340" cy="500" r="5"/></g>
 </svg>
