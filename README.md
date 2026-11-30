@@ -1,65 +1,130 @@
-<h1 align="center">Hi, I'm Sri Harshitha 👋</h1>
-<h3 align="center">B.Tech Final Year Student | Building backend systems & data-driven products</h3>
+<div align="center">
+  <img src="assets/profile-banner.jpg" alt="Sri Harshitha — Data, Engineering, AI, Software" width="100%" />
+  <p><strong>DATA ENGINEERING · ANALYTICS · BACKEND · AI</strong></p>
+  <p>Building pipelines, analyzing problems, and turning ideas into working systems.</p>
+  <a href="https://github.com/sriharshitha37">GitHub</a> · <a href="https://linkedin.com/in/sriharshithab">LinkedIn</a> · <a href="mailto:boddusriharshitha37@gmail.com">Email</a>
+</div>
+
+---
+
+## About
+
+Final-year Electrical Engineering student at <strong>SVNIT Surat</strong> interested in data-intensive systems, analytics, backend engineering, and AI-powered applications. I like projects that connect reliable infrastructure, useful insights, and practical user-facing tools.
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🍽️ Zomato AI Data Engineering Platform</h3>
+An end-to-end ELT platform that moves raw food-delivery data through a cloud warehouse and into analytics and AI applications.
+<ul><li>Bronze / Silver / Gold medallion architecture</li><li>Incremental transformations and data quality checks</li><li>Pipeline orchestration with Airflow and Docker</li><li>LLM review enrichment, RAG, and text-to-SQL</li></ul>
+<strong>Stack:</strong> AWS S3 · Snowflake · dbt · Airflow · Docker · OpenAI · Streamlit<br/><a href="https://github.com/sriharshitha37/zomato-ai-data-engineering">Repository ↗</a>
+</td>
+<td width="50%" valign="top">
+<h3>🚢 Supply Chain Analysis</h3>
+Comparing logistics alternatives to understand transportation costs and support operational decisions.
+<ul><li>Air vs. Sea transportation analysis</li><li>Route A vs. Route B cost comparison</li><li>Statistical comparisons and hypothesis testing</li><li>Cost-focused findings and recommendations</li></ul>
+<strong>Stack:</strong> Python · Pandas · NumPy · SciPy<br/><a href="https://github.com/sriharshitha37/supply-chain-analysis">Repository ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📉 Customer Funnel & Revenue Analytics</h3>
+Analyzed 20K+ sessions across a four-stage funnel, investigating checkout abandonment and conversion opportunities.
+<ul><li>59.62% checkout drop-off identified</li><li>Revenue and conversion segmentation</li><li>Channel, region, device, and category dashboards</li></ul>
+<strong>Stack:</strong> SQL · Python · Excel · Power BI<br/><a href="https://github.com/sriharshitha37/Funnel_Analysis">Repository ↗</a>
+</td>
+<td width="50%" valign="top">
+<h3>🛍️ Customer Shopping Behavior Analysis</h3>
+Explored retail purchase patterns, customer segments, and repeat-purchase drivers using Python, SQL, and BI.
+<ul><li>Data cleaning and feature engineering</li><li>SQL queries, subqueries, and window functions</li><li>Customer segmentation and product ranking</li><li>Interactive Power BI dashboard</li></ul>
+<strong>Stack:</strong> Python · Pandas · PostgreSQL · Power BI<br/><a href="https://github.com/sriharshitha37/customer_shopping_behavior_analysis">Repository ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🏦 BackendLedger — Bank Transaction System</h3>
+Ledger-oriented financial backend emphasizing transaction records, traceability, and accurate balance calculation.
+<ul><li>Debit/credit ledger entries and audit history</li><li>Balances calculated from ledger records</li><li>Idempotency to help prevent duplicate transactions</li><li>JWT authentication and password hashing</li></ul>
+<strong>Stack:</strong> Node.js · Express · MongoDB · JWT<br/><a href="https://github.com/sriharshitha37/Bank_Transaction_System">Repository ↗</a> · <a href="https://bank-transaction-system-ctgt.onrender.com">Live Demo ↗</a>
+</td>
+<td width="50%" valign="top">
+<h3>📈 Stock Price Alert Service</h3>
+API service for monitoring stock prices, configurable threshold alerts, and technical indicator signals.
+<ul><li>Price threshold monitoring</li><li>14-day RSI calculation</li><li>SQLite persistence</li><li>FastAPI endpoints and API documentation</li></ul>
+<strong>Stack:</strong> Python · FastAPI · SQLite · yfinance<br/><a href="https://github.com/sriharshitha37/Stock_Alert_Service">Repository ↗</a> · <a href="https://stock-alert-service.onrender.com/ui">Live Demo ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🤖 LendWise — AI Lending Workflow</h3>
+Multi-agent AI application exploring digital loan onboarding, document processing, risk evaluation, and compliance workflows.
+<ul><li>Document intake and extraction</li><li>Identity and risk evaluation components</li><li>Agent-based workflow</li><li>FastAPI services with web interface</li></ul>
+<strong>Stack:</strong> Python · FastAPI · LLMs · AI Agents · React<br/><a href="https://github.com/sriharshitha37/lendwise-ai">Repository ↗</a> · <a href="https://lendwise-ai.vercel.app">Live Demo ↗</a>
+</td>
+<td width="50%" valign="top">
+<h3>🌏 Japan Economic Analysis Dashboard</h3>
+Interactive dashboard exploring demographic trends and potential economic and workforce impacts.
+<ul><li>World Bank data integration</li><li>Demographic and labor-force analysis</li><li>Regression-based projections</li><li>Interactive data exploration</li></ul>
+<strong>Stack:</strong> Python · Streamlit · Pandas · Plotly · SciPy<br/><a href="https://github.com/sriharshitha37/japan-economic-analysis">Repository ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>💳 Fintech Risk Insights</h3>
+Payment analytics dashboard featuring transaction monitoring, risk indicators, anomaly rules, and operational insights.
+<ul><li>Payment transaction simulation</li><li>Failure-rate and high-value anomaly checks</li><li>Rule-based risk logic</li><li>Dashboard visualizations</li></ul>
+<strong>Stack:</strong> JavaScript · React · Chart.js<br/><a href="https://github.com/sriharshitha37/Fintech_risk_insights">Repository ↗</a>
+</td>
+<td width="50%" valign="top">
+<h3>💰 Expense Tracker</h3>
+Browser-based expense management app for organizing, filtering, and visualizing spending.
+<ul><li>Manage expense entries</li><li>Expense categories and filtering</li><li>Monthly budget tracking</li><li>Visual summaries</li></ul>
+<strong>Stack:</strong> HTML · CSS · JavaScript<br/><a href="https://github.com/sriharshitha37/expense-tracker">Repository ↗</a> · <a href="https://smartbudgetbuddy.netlify.app">Live Demo ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🎥 Converge</h3>
+Zoom-inspired web application exploring real-time communication and full-stack development.<br/><strong>Stack:</strong> JavaScript · Web app<br/><a href="https://github.com/sriharshitha37/Converge">Repository ↗</a>
+</td>
+<td width="50%" valign="top">
+<h3>🧠 Medical RAG Chatbot</h3>
+AI application exploring retrieval-augmented conversational experiences in a medical-information context.<br/><a href="https://github.com/sriharshitha37/medical-rag-chatbot">Repository ↗</a>
+</td>
+</tr>
+</table>
+
+## Tech Toolbox
 
 <p align="center">
-I build production-style backend systems and AI-driven applications, and analyze data to drive business decisions. Currently preparing for SDE and Data Analyst roles.
+<img src="https://skillicons.dev/icons?i=python,java,js,cpp,c" alt="Languages"/><br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,mongodb,mysql,postgres,git,github" alt="Data and tools"/><br/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi" alt="Frameworks"/>
 </p>
+<p align="center"><strong>Also working with:</strong> Snowflake · dbt · Apache Airflow · Power BI · Excel · Pandas · NumPy · OpenAI</p>
+
+## GitHub Activity
 
 <p align="center">
-<a href="https://linkedin.com/in/sriharshithab"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:boddusriharshitha37@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<img src="https://github-readme-stats.vercel.app/api?username=sriharshitha37&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sriharshitha37&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top languages"/>
+</p>
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sriharshitha37&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution activity graph"/>
 </p>
 
----
+## Open Source & Community
 
-### 🛠️ Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+- GirlScript Summer of Code (GSSoC) Extended contributor
+- Hacktoberfest 2024 — 4 merged contributions
+- Hackathons, community projects, and continued hands-on learning
 
 ---
 
-### 💻 Featured Projects — Software Engineering
-
-**[BackendLedger — Bank-Grade Transaction System](https://bank-transaction-system-ctgt.onrender.com)**
-`Node.js` `Express` `MongoDB` `JWT` · [Live Demo](https://bank-transaction-system-ctgt.onrender.com)
-
-A ledger-based transaction backend simulating professional banking systems. Implements double-entry-style debit/credit records with an immutable audit trail, dynamic balance calculation from ledger aggregation (not stored balances), and idempotency keys to prevent duplicate transactions a critical requirement in financial systems. Includes JWT auth, bcrypt password hashing, and email notifications via Nodemailer.
-
-**[LendAI — AI Loan Processing Platform](https://lendwise-ai.vercel.app/)**
-`Python` `FastAPI` `LLMs` `REST APIs` · [Live Demo](https://lendwise-ai.vercel.app/)
-
-Multi-agent AI platform automating loan onboarding, eligibility assessment, document verification, and conversational support. Built secure document pipelines extracting and validating data from Aadhaar/PAN, with REST APIs connecting AI agents to backend financial workflows end-to-end.
-
-**[Stock Price Alert Microservice](https://stock-alert-service.onrender.com/ui)**
-`Python` `FastAPI` `SQLite` `yfinance` · [Live Demo](https://stock-alert-service.onrender.com/ui)
-
-FastAPI microservice monitoring live stock prices with configurable threshold-based alerts. Computes 14-day RSI server-side to flag overbought/oversold conditions. RESTful design with SQLite persistence and interactive Swagger docs.
-
----
-
-### 📊 Featured Projects — Data Analytics
-
-**[Customer Funnel & Revenue Analytics](https://github.com/sriharshitha37/Funnel_Analysis)**
-`Python` `SQL` `Pandas` `Power BI` `Excel` . [Github](https://github.com/sriharshitha37/Funnel_Analysis)
-
-Analyzed 20,000+ customer sessions across a 4-stage conversion funnel, identifying a **59.62% checkout abandonment rate** driving the largest revenue leakage. Processed $1.17M+ in transaction data and built an interactive Power BI dashboard tracking 7+ KPIs (revenue, conversion rate, channel, device, region, category). Recommended checkout optimizations and targeted campaigns projected to recover 10%+ lost conversions per cycle.
-
-**[Customer Shopping Behavior Analysis](https://github.com/sriharshitha37/customer_shopping_behavior_analysis)**
-`Python` `Pandas` `PostgreSQL` `Power BI`   .[Github](https://github.com/sriharshitha37/customer_shopping_behavior_analysis)
-
-Analyzed retail customer data to uncover drivers of repeat purchases, including discounts, seasonality, and shipping type. Cleaned and engineered features (age groups, purchase frequency conversion) in Pandas, then loaded data into PostgreSQL via SQLAlchemy for analysis using subqueries and window functions segmenting customers into New, Returning, and Loyal tiers and ranking top-selling products per category. Built an interactive Power BI dashboard with slicers for subscription status, gender, and category, surfacing KPIs like average spend and review ratings across demographics.
-
----
-
-<p align="center"><i>Open to SDE and Data Analyst opportunities — let's connect!</i></p>
-
-
+<div align="center">
+<strong>BUILD · ANALYZE · INNOVATE</strong><br/>
+<em>Thanks for stopping by. Explore my repositories and feel free to connect.</em><br/>
+<a href="https://github.com/sriharshitha37">GitHub</a> · <a href="https://linkedin.com/in/sriharshithab">LinkedIn</a> · <a href="mailto:boddusriharshitha37@gmail.com">Email</a>
+</div>
