@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.jpg" alt="Sri Harshitha — Data, Engineering, AI, Software" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Sri Harshitha — Data, Engineering, AI, Software" width="100%" />
   <p><strong>DATA ENGINEERING · ANALYTICS · BACKEND · AI</strong></p>
   <p>Building pipelines, analyzing problems, and turning ideas into working systems.</p>
   <a href="https://github.com/sriharshitha37">GitHub</a> · <a href="https://linkedin.com/in/sriharshithab">LinkedIn</a> · <a href="mailto:boddusriharshitha37@gmail.com">Email</a>
