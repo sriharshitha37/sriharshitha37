@@ -105,16 +105,6 @@ AI application exploring retrieval-augmented conversational experiences in a med
 </p>
 <p align="center"><strong>Also working with:</strong> Snowflake · dbt · Apache Airflow · Power BI · Excel · Pandas · NumPy · OpenAI</p>
 
-## GitHub Activity
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=sriharshitha37&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sriharshitha37&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top languages"/>
-</p>
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sriharshitha37&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution activity graph"/>
-</p>
-
 ## Open Source & Community
 
 - GirlScript Summer of Code (GSSoC) Extended contributor
